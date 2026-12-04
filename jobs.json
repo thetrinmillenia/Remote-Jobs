@@ -1,5 +1,25 @@
 [
   {
+    "title": "Medicare Medical Doctor (1099)",
+    "company": "Pair Team",
+    "url": "https://job-boards.greenhouse.io/pairteam/jobs/8971581002",
+    "salary": "$130 / hr",
+    "level": "Mid",
+    "remote": "California, United States",
+    "tags": [
+      "healthcare",
+      "tech/startup",
+      "customer service"
+    ],
+    "feature": false,
+    "phoneFlag": false,
+    "note": "This role will provide virtual care to Medicare patients with chronic, complex, and…",
+    "source": "Greenhouse",
+    "datePosted": "",
+    "dateAdded": "2026-11-30",
+    "needsReview": false
+  },
+  {
     "title": "Associate Product Manager, Data Governance",
     "company": "Omada Health",
     "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8259191",
@@ -2146,27 +2166,6 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-09-07",
-    "needsReview": false,
-    "closed": false
-  },
-  {
-    "title": "Partner Operations Manager",
-    "company": "Ascertain",
-    "url": "https://www.ascertain.com/careers?ashby_jid=27f83deb-fc72-4088-b3ad-8d0d232a585f",
-    "salary": "$85,000 – $95,000",
-    "level": "Mid",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "customer service"
-    ],
-    "feature": false,
-    "phoneFlag": false,
-    "note": "Note: I'm new to WebFlow but this was a crisis as the Ashby…",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-09-04",
-    "srcMsg": "https://www.ascertain.com/careers?ashby_jid=27f83deb-fc72-4088-b3ad-8d0d232a585f",
     "needsReview": false,
     "closed": false
   },
