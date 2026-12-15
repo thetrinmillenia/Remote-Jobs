@@ -1,5 +1,46 @@
 [
   {
+    "title": "Consultant Relations, Business Development Rep (BDR)",
+    "company": "Omada Health",
+    "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397950",
+    "salary": "$195,640 – $211,970",
+    "level": "Mid",
+    "remote": "Remote, USA",
+    "tags": [
+      "healthcare",
+      "tech/startup",
+      "customer service",
+      "sales"
+    ],
+    "feature": true,
+    "phoneFlag": false,
+    "note": "You will also help influence consultant advocacy on active deals to increase Omada’s…",
+    "source": "Greenhouse",
+    "datePosted": "",
+    "dateAdded": "2026-12-11",
+    "needsReview": false
+  },
+  {
+    "title": "Principal Product Manager",
+    "company": "Pair Team",
+    "url": "https://job-boards.greenhouse.io/pairteam/jobs/8984293002",
+    "salary": "$225,000 – $260,000",
+    "level": "Mid",
+    "remote": "Remote (United States)",
+    "tags": [
+      "healthcare",
+      "finance",
+      "tech/startup"
+    ],
+    "feature": false,
+    "phoneFlag": false,
+    "note": "You will establish a unified foundation for task-based care delivery while creating a…",
+    "source": "Greenhouse",
+    "datePosted": "",
+    "dateAdded": "2026-12-11",
+    "needsReview": false
+  },
+  {
     "title": "Area Director, Partnerships Team - Central Region",
     "company": "Talkiatry",
     "url": "https://jobs.ashbyhq.com/talkiatry/c59b1386-3af7-47c2-b5d5-8015e4ae051a",
@@ -1302,27 +1343,6 @@
     "closed": false
   },
   {
-    "title": "Accounts Receivable Specialist",
-    "company": "Geode Careers",
-    "url": "https://geodehealth.wd1.myworkdayjobs.com/geode/job/Remote-USA/Accounts-Receivable-Specialist_JR103005-1",
-    "salary": "$22 – $24 / hr",
-    "level": "Mid",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "customer service"
-    ],
-    "feature": false,
-    "phoneFlag": false,
-    "note": "workday.clientOrigin : cdnOrigin; var uxInsightsScript = createScriptTag(uxInsightsUrlOrigin + uxInsightsAsset); document.head.appendChild(uxInsightsScript);",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-10-12",
-    "srcMsg": "https://geodehealth.wd1.myworkdayjobs.com/geode/job/Remote-USA/Accounts-Receivable-Specialist_JR103005-1",
-    "needsReview": false,
-    "closed": false
-  },
-  {
     "title": "Client Success Manager (Small-Market)",
     "company": "Garner Health",
     "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6091990004",
@@ -1784,29 +1804,6 @@
     "closed": false
   },
   {
-    "title": "Admissions Coordinator",
-    "company": "Charlie Health",
-    "url": "https://www.charliehealth.com/careers?gh_jid=6161976004",
-    "salary": "$66,000 – $84,000",
-    "level": "Entry",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "tech/startup",
-      "customer service",
-      "sales"
-    ],
-    "feature": false,
-    "phoneFlag": false,
-    "note": "key ) { return; } var pollAttempts = 0; var POLL_INTERVAL_MS = 50…",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-09-24",
-    "srcMsg": "https://www.charliehealth.com/careers?gh_jid=6161976004",
-    "needsReview": false,
-    "closed": false
-  },
-  {
     "title": "Senior Technical Recruiter",
     "company": "Commure",
     "url": "https://jobs.ashbyhq.com/commure/563c02e3-96c0-4838-adb7-be38faafe07b",
@@ -2154,74 +2151,6 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-09-11",
-    "needsReview": false,
-    "closed": false
-  },
-  {
-    "title": "Customer Success Manager",
-    "company": "NuvemRX",
-    "url": "https://job-boards.greenhouse.io/nuvem/jobs/4324543009",
-    "salary": "$80,000 – $90,000",
-    "level": "Entry",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "tech/startup",
-      "customer service",
-      "sales"
-    ],
-    "feature": true,
-    "phoneFlag": false,
-    "note": "In this role, you will: Customer Outcomes & Value Delivery Own a portfolio…",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-09-11",
-    "srcMsg": "https://job-boards.greenhouse.io/nuvem/jobs/4324543009",
-    "needsReview": false,
-    "closed": false
-  },
-  {
-    "title": "Release of Information Specialist",
-    "company": "Charlie Health",
-    "url": "https://www.charliehealth.com/careers?gh_jid=4529132004",
-    "salary": "$44,000 – $60,000",
-    "level": "Entry",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "tech/startup",
-      "customer service"
-    ],
-    "feature": false,
-    "phoneFlag": false,
-    "note": "key ) { return; } var pollAttempts = 0; var POLL_INTERVAL_MS = 50…",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-09-11",
-    "srcMsg": "https://www.charliehealth.com/careers?gh_jid=4529132004",
-    "needsReview": false,
-    "closed": false
-  },
-  {
-    "title": "Customer Success Specialist",
-    "company": "Prolaio",
-    "url": "https://job-boards.greenhouse.io/prolaio/jobs/5386365008",
-    "salary": "$25.96 / hr",
-    "level": "Entry",
-    "remote": "Remote",
-    "tags": [
-      "healthcare",
-      "finance",
-      "tech/startup",
-      "customer service"
-    ],
-    "feature": false,
-    "phoneFlag": false,
-    "note": "Innovative Environment : You will be part of an organization doing something that’s…",
-    "source": "Slack",
-    "datePosted": "",
-    "dateAdded": "2026-09-11",
-    "srcMsg": "https://job-boards.greenhouse.io/prolaio/jobs/5386365008",
     "needsReview": false,
     "closed": false
   },
