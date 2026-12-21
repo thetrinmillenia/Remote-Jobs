@@ -1,5 +1,68 @@
 [
   {
+    "title": "Senior Business Data Analyst, Business Analytics",
+    "company": "Grow Therapy",
+    "url": "https://jobs.ashbyhq.com/grow-therapy/4a729c5c-4781-4e99-b9be-e72131a30643",
+    "salary": "$124,000 – $139,000",
+    "level": "Mid",
+    "remote": "New York City",
+    "tags": [
+      "healthcare",
+      "finance",
+      "tech/startup",
+      "customer service"
+    ],
+    "feature": false,
+    "phoneFlag": false,
+    "note": "Applicability varies by role, employment type, and location; please refer to the job…",
+    "source": "Ashby",
+    "datePosted": "",
+    "dateAdded": "2026-12-17",
+    "needsReview": false
+  },
+  {
+    "title": "Sr. Staff Engineer - Applied AI, Patient",
+    "company": "Rula",
+    "url": "https://jobs.ashbyhq.com/rula/6a13267b-3f5c-4284-a79f-e87b89f471bc",
+    "salary": "$254,100 – $318,150",
+    "level": "Mid",
+    "remote": "Remote - United States",
+    "tags": [
+      "healthcare",
+      "finance",
+      "tech/startup",
+      "customer service"
+    ],
+    "feature": true,
+    "phoneFlag": false,
+    "note": "We aim to create a world where mental health is no longer stigmatized…",
+    "source": "Ashby",
+    "datePosted": "",
+    "dateAdded": "2026-12-17",
+    "needsReview": false
+  },
+  {
+    "title": "Strategic Finance Manager",
+    "company": "Headway",
+    "url": "https://jobs.ashbyhq.com/headway/80b9e9d6-bcc7-499d-bc91-d5ca5ec3fdcd",
+    "salary": "$152,000 – $200,000",
+    "level": "Mid",
+    "remote": "Remote",
+    "tags": [
+      "healthcare",
+      "finance",
+      "tech/startup",
+      "customer service"
+    ],
+    "feature": false,
+    "phoneFlag": false,
+    "note": "You'll own core parts of our planning and forecasting rhythm, and you'll be…",
+    "source": "Ashby",
+    "datePosted": "",
+    "dateAdded": "2026-12-17",
+    "needsReview": false
+  },
+  {
     "title": "Consultant Relations, Business Development Rep (BDR)",
     "company": "Omada Health",
     "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397950",
@@ -18,7 +81,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-12-11",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Principal Product Manager",
@@ -38,7 +102,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-12-11",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Area Director, Partnerships Team - Central Region",
@@ -59,7 +124,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-09",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Account Executive",
@@ -80,7 +146,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-12-08",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote)",
@@ -101,7 +168,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-08",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Sr. Manager, Strategic Finance",
@@ -122,7 +190,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-08",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Staff Software Engineer, Claims & AI Billing",
@@ -143,7 +212,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-07",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Remote Cardiology Nurse Practitioner - MS License Required",
@@ -163,7 +233,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-12-07",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Customer Success Advisor - US Remote",
@@ -184,7 +255,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-12-07",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Engineering Manager, Partnerships",
@@ -205,7 +277,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-04",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Director of Revenue Strategy & Planning",
@@ -247,7 +320,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-12-04",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Medicare Medical Doctor (1099)",
@@ -267,7 +341,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-30",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Associate Product Manager, Data Governance",
@@ -288,7 +363,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-30",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Director, Partnerships",
@@ -309,7 +385,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-27",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Telehealth Physician Assistant - Eating Disorders (Pacific Time Zone - Remote)",
@@ -330,7 +407,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-27",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Software Engineer DOLCE",
@@ -351,7 +429,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-27",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Senior Product Manager, Platform (Clinical)",
@@ -414,7 +493,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-23",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Remote Nurse Practitioner - CT or NY License Required",
@@ -434,7 +514,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-23",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Marketing Operations Manager - US Remote",
@@ -455,7 +536,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-20",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Senior/Staff Engineer, Cloud & Infrastructure Security",
@@ -476,7 +558,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-20",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Director, Payer Marketing",
@@ -518,7 +601,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-17",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Account Executive - Mid-Central",
@@ -539,7 +623,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-16",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Manager, Provider Partnerships - Washington, DC",
@@ -580,7 +665,8 @@
     "source": "Greenhouse",
     "datePosted": "",
     "dateAdded": "2026-11-16",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Field Sales Representative (Portland)",
@@ -622,7 +708,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-13",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Sr. Product Designer",
@@ -643,7 +730,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-12",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Senior Product Manager, Platform (Clinical)",
@@ -664,7 +752,8 @@
     "source": "Ashby",
     "datePosted": "",
     "dateAdded": "2026-11-12",
-    "needsReview": false
+    "needsReview": false,
+    "closed": false
   },
   {
     "title": "Senior Technical Recruiter",
